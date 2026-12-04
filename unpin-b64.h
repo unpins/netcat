@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT */
 /* b64_ntop for libcs that don't have one.
  *
  * It is a BIND/libresolv extension: glibc and the BSDs declare it in

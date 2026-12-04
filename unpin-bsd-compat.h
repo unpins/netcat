@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MIT */
 /* What the Debian port of OpenBSD nc needs beyond its Linux + libbsd base,
  * for macOS and cosmopolitan. On Linux every block here compiles away.
  *
